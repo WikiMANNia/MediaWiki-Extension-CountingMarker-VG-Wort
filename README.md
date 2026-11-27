@@ -10,17 +10,12 @@ MediaWiki-Erweiterung zum Verwalten von Zählmarken und Erstellen einer Jahresme
 5. Automatisches Erstellen einer Jahresmeldung (XML-Datei)
 6. Statistik-Übersichten
 
-Fragen Sie nach einer Lizenz unter:
-https://wikimannia.org/reg/kontakt.php
+[Fragen Sie nach einer Lizenz](https://wikimannia.org/reg/kontakt.php)
 
-Sehen Sie eine Demo-Installation:
-https://vgwort.wikimannia.org/Spezial:Zählmarken
+Sehen Sie eine [Demo-Installation](https://wipi.wikimannia.org/Special:Counting_marker)
 
-Change log/Versionshistorie:
-https://vgwort.wikimannia.org/Spezial:Zählmarken/about#changelog
+[Change log/Versionshistorie](https://wipi.wikimannia.org/Special:Counting_marker/about#changelog)
 
-Sehen Sie die Beschreibung in unserem Blog mit Bildschirmphotos:
-https://blog.wikimannia.org/mediawiki-erweiterung-countingmarker-vg-wort/
+Sehen Sie die Beschreibung in unserem [Blog mit Bildschirmphotos](https://blog.wikimannia.org/mediawiki-erweiterung-countingmarker-vg-wort/)
 
-MediaWiki:
-https://www.mediawiki.org/wiki/Extension:CountingMarker
+[MediaWiki-Dokumentation](https://wikimannia.org/mediawiki.org/Extension-CountingMarker.html)
